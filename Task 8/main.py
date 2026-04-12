@@ -102,6 +102,7 @@ anomalies = filtered_df[
     (filtered_df["profit"] < 0) &
     (filtered_df["score"] > 80)
 ]
+st.write("Фильмы с высоким рейтингом, но убытком:")
 st.dataframe(
     anomalies[["names", "year", "score", "budget_x", "revenue", "profit"]].head(10)
 )
